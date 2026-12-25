@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guía Digital · Bariloche</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-icon">🌲</span>
+        <span id="header-titulo" class="brand-title">Cabaña — Guía Digital</span>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Idioma">
+        <button class="lang-btn active" data-lang="es">🇦🇷 ES</button>
+        <button class="lang-btn" data-lang="en">🇬🇧 EN</button>
+        <button class="lang-btn" data-lang="pt">🇧🇷 PT</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="app"></main>
+
+  <div id="modal" class="modal hidden" aria-hidden="true">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-card" role="dialog" aria-modal="true">
+      <div class="modal-header">
+        <h3 id="modal-titulo"></h3>
+        <button id="modal-cerrar" class="modal-close" aria-label="Cerrar">✕</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

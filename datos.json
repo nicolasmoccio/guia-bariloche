@@ -1,0 +1,272 @@
+{
+  "config": {
+    "whatsapp": "5492944000000",
+    "emergencias": [
+      {
+        "label": { "es": "Emergencias 911", "en": "Emergency 911", "pt": "Emergências 911" },
+        "numero": "911"
+      },
+      {
+        "label": { "es": "Hospital Ramón Carrillo", "en": "Ramón Carrillo Hospital", "pt": "Hospital Ramón Carrillo" },
+        "numero": "107"
+      }
+    ]
+  },
+  "ui": {
+    "es": {
+      "subtitulo": "Guía Digital",
+      "bienvenida": "¡Bienvenidos!",
+      "info_util": "Información Útil",
+      "direccion": "Dirección",
+      "wifi": "Wi-Fi",
+      "clave": "Clave",
+      "checkin": "Check-in",
+      "checkout": "Check-out",
+      "copiar": "Copiar",
+      "copiado": "✓ Copiado",
+      "ver": "VER",
+      "ver_mapa": "Ver Mapa",
+      "recomendados": "Recomendados en la Zona",
+      "wa_titulo": "WhatsApp Anfitrión",
+      "wa_sub": "Consultas y avisos directos",
+      "wa_mensaje": "Hola! Te escribo desde",
+      "cerrar": "Cerrar",
+      "pendiente_video": "Próximamente vas a poder ver el video de la estufa acá.",
+      "pendiente_foto": "Próximamente vas a poder ver la foto del contenedor acá.",
+      "elegir_unidad": "Seleccioná tu alojamiento"
+    },
+    "en": {
+      "subtitulo": "Digital Guide",
+      "bienvenida": "Welcome!",
+      "info_util": "Quick Info",
+      "direccion": "Address",
+      "wifi": "Wi-Fi",
+      "clave": "Password",
+      "checkin": "Check-in",
+      "checkout": "Check-out",
+      "copiar": "Copy",
+      "copiado": "✓ Copied",
+      "ver": "VIEW",
+      "ver_mapa": "Open Map",
+      "recomendados": "Local Recommendations",
+      "wa_titulo": "Host WhatsApp",
+      "wa_sub": "Direct messages & support",
+      "wa_mensaje": "Hi! I'm writing from",
+      "cerrar": "Close",
+      "pendiente_video": "The heater video guide will be available here soon.",
+      "pendiente_foto": "The trash bin photo will be available here soon.",
+      "elegir_unidad": "Select your accommodation"
+    },
+    "pt": {
+      "subtitulo": "Guia Digital",
+      "bienvenida": "Bem-vindos!",
+      "info_util": "Informações Úteis",
+      "direccion": "Endereço",
+      "wifi": "Wi-Fi",
+      "clave": "Senha",
+      "checkin": "Check-in",
+      "checkout": "Check-out",
+      "copiar": "Copiar",
+      "copiado": "✓ Copiado",
+      "ver": "VER",
+      "ver_mapa": "Ver Mapa",
+      "recomendados": "Recomendações na Região",
+      "wa_titulo": "WhatsApp Anfitrião",
+      "wa_sub": "Dúvidas e avisos diretos",
+      "wa_mensaje": "Olá! Estou escrevendo de",
+      "cerrar": "Fechar",
+      "pendiente_video": "Em breve o vídeo de como usar o aquecedor estará disponível aqui.",
+      "pendiente_foto": "Em breve a foto da lixeira estará disponível aqui.",
+      "elegir_unidad": "Selecione sua acomodação"
+    }
+  },
+  "recomendados": [
+    {
+      "icono": "🛒",
+      "nombre": "Supermercado Grupo 2000",
+      "maps": "https://www.google.com/maps/place/Grupo+2000+Supermercado/@-41.1389359,-71.3186232,18z/data=!4m14!1m7!3m6!1s0x961a7b117f3710c7:0x4a766366adc42181!2sGrupo+2000+Supermercado!8m2!3d-41.1389377!4d-71.3174762!16s%2Fg%2F1tf9v03t!3m5!1s0x961a7b117f3710c7:0x4a766366adc42181!8m2!3d-41.1389377!4d-71.3174762!16s%2Fg%2F1tf9v03t?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D"
+    },
+    {
+      "icono": "🚌",
+      "nombre": "Parada de Colectivo (SUBE)",
+      "maps": "https://www.google.com/maps/place/20+de+Junio+y+24+de+Septiembre/@-41.1375408,-71.3176018,18.17z/data=!4m15!1m8!3m7!1s0x961a7b123df67b5b:0xdbb44e973106e2e4!2s20+de+Junio+674,+R8400+San+Carlos+de+Bariloche,+R%C3%ADo+Negro!3b1!8m2!3d-41.1377415!4d-71.3160696!16s%2Fg%2F11ss6hzlhr!3m5!1s0x961a7b0df66fa9af:0x667196ca23b16193!8m2!3d-41.13679!4d-71.31597!16s%2Fg%2F11s2rxsr4f?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D"
+    },
+    {
+      "icono": "🥐",
+      "nombre": "Mi Piace",
+      "maps": "https://www.google.com/maps/place/Mi+Piace/@-41.138184,-71.3217317,18z/data=!4m6!3m5!1s0x961a7b11967c4fa1:0x894a522709badb24!8m2!3d-41.1384971!4d-71.3179605!16s%2Fg%2F11hb9lq6j6?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D"
+    },
+    {
+      "icono": "💊",
+      "nombre": "Farmacia Nueva Brown",
+      "maps": "https://www.google.com/maps/search/?api=1&query=Farmacia+Nueva+Brown+Av+de+los+Pioneros+195+San+Carlos+de+Bariloche"
+    },
+    {
+    "icono": "🏥",
+      "nombre": "Hospital HPR",
+      "maps": "https://www.google.com/maps/search/?api=1&query=Hospital+Privado+Regional+del+Sur+20+de+Febrero+598+San+Carlos+de+Bariloche"
+    }
+      ],
+
+    "excursiones": [
+    {
+      "icono": "🚢",
+      "nombre": "Puerto Blest",
+      "maps": "https://www.google.com/maps/search/?api=1&query=Puerto+Blest+San+Carlos+de+Bariloche"
+    },
+    {
+      "icono": "⛵",
+      "nombre": "Isla Victoria",
+      "maps": "https://www.google.com/maps/search/?api=1&query=Isla+Victoria+San+Carlos+de+Bariloche"
+    },
+    {
+      "icono": "🚡",
+      "nombre": "Cerro Otto",
+      "maps": "https://www.google.com/maps/place/Telef%C3%A9rico+Cerro+Otto/@-41.1293491,-71.3721189,17z/data=!3m1!4b1!4m6!3m5!1s0x961a7c9cf5d63e61:0xb1f1f646732586b7!8m2!3d-41.1293532!4d-71.369544!16s%2Fg%2F11cn3vqmd1?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D"
+    },
+    {
+      "icono": "🏔️",
+      "nombre": "Cerro Campanario",
+      "maps": "https://www.google.com/maps/search/cerro+campanario/@-41.073338,-71.4792154,15z?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D"
+    },
+    {
+      "icono": "⛷️",
+      "nombre": "Cerro Catedral (invierno)",
+      "maps": "https://www.google.com/maps/place/Catedral+Alta+Patagonia/@-41.1655305,-71.448076,17z/data=!4m10!1m2!2m1!1scatedral!3m6!1s0x961a7c9cf5d63e61:0x79acc2e5fc855e2e!8m2!3d-41.1655195!4d-71.4441282!15sCghjYXRlZHJhbFoKIghjYXRlZHJhbJIBCnNraV9yZXNvcnSaAURDaTlEUVVsUlFVTnZaRU5vZEhsalJqbHZUMjFLTVdOSFJuZGFiWFF4VFhreGJHUnJhR2xQVmprMFZVWkdTVll6WXhBQuABAPoBBAgAECg!16s%2Fm%2F0w_y50d?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D"
+    },
+    {
+      "icono": "🚗",
+      "nombre": "Circuito Chico",
+      "maps": "https://www.google.com/maps/search/?api=1&query=Circuito+Chico+San+Carlos+de+Bariloche"
+    },
+    {
+      "icono": "🏖️",
+      "nombre": "Playa Sin Viento",
+      "maps": "https://www.google.com/maps/search/?api=1&query=Playa+Sin+Viento+San+Carlos+de+Bariloche"
+    },
+    {
+      "icono": "🌊",
+      "nombre": "Playa Bonita",
+      "maps": "https://www.google.com/maps/search/?api=1&query=Playa+Bonita+San+Carlos+de+Bariloche"
+    }
+
+  ],
+
+    "restaurantes": [
+    {
+      "icono": "🥩",
+      "nombre": "El Galpón de Salo",
+      "maps": "https://www.google.com/maps/search/?api=1&query=El+Galpon+de+Salo+San+Carlos+de+Bariloche"
+    },
+    {
+      "icono": "🥩",
+      "nombre": "El Boliche de Alberto",
+      "maps": "https://www.google.com/maps/search/?api=1&query=El+Boliche+de+Alberto+San+Carlos+de+Bariloche"
+    },
+    {
+      "icono": "🍝",
+      "nombre": "El Boliche de Alberto Pastas",
+      "maps": "https://www.google.com/maps/search/?api=1&query=El+Boliche+de+Alberto+Pastas+San+Carlos+de+Bariloche"
+    },
+    {
+      "icono": "🍕",
+      "nombre": "Pizzería Popular",
+      "maps": "https://www.google.com/maps/search/?api=1&query=Pizzeria+Popular+San+Carlos+de+Bariloche"
+    },
+    {
+      "icono": "🍽️",
+      "nombre": "La Fonda del Tío",
+      "maps": "https://www.google.com/maps/search/?api=1&query=La+Fonda+del+Tio+San+Carlos+de+Bariloche"
+    },
+    {
+      "icono": "🥩",
+      "nombre": "El Nuevo Boliche",
+      "maps": "https://www.google.com/maps/search/?api=1&query=El+Nuevo+Boliche+San+Carlos+de+Bariloche"
+    },
+    {
+      "icono": "🍺",
+      "nombre": "Manush",
+      "maps": "https://www.google.com/maps/search/?api=1&query=Cerveceria+Manush+San+Carlos+de+Bariloche"
+    },
+    {
+      "icono": "🍺",
+      "nombre": "Wesley",
+      "maps": "https://www.google.com/maps/place/Downtown+Pub+Wesley+Brewery/@-41.1360323,-71.3125263,18.71z/data=!4m10!1m2!2m1!1swesley+bariloche!3m6!1s0x961a7b0d50beeb83:0x8939ad291e46d53f!8m2!3d-41.1352931!4d-71.311755!15sChB3ZXNsZXkgYmFyaWxvY2hlWhIiEHdlc2xleSBiYXJpbG9jaGWSAQdicmV3cHVimgFEQ2k5RFFVbFJRVU52WkVOb2RIbGpSamx2VDJ0YU1WSXphRkpUV0ZVeVZteHZNMkl5VWtOTlJFWnlaRlUxUjAxSFl4QULgAQD6AQQIABA-!16s%2Fg%2F11clvbzdx7?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D"
+    },
+    {
+      "icono": "🍔",
+      "nombre": "La Casa de la Hamburguesa",
+      "maps": "https://www.google.com/maps/search/La+Casa+de+la+Hamburguesa+San+Carlos+de+Bariloche/@-41.1374617,-71.3196319,17z?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D"
+    }
+  ],
+    
+  "unidades": {
+    "cabana": {
+      "nombre": "Cabaña",
+      "titulo_guia": {
+        "es": "Guía de la Cabaña",
+        "en": "Cabin Guide",
+        "pt": "Guia da Cabana"
+      },
+      "direccion": "20 de Junio 674",
+      "wifi_red": "Movistar Martinez",
+      "wifi_clave": "0709casa",
+      "checkin": {
+        "es": "a partir de las 15:00 hs",
+        "en": "from 3:00 PM",
+        "pt": "a partir das 15:00"
+      },
+      "checkout": "10:00 hs",
+      "items_guia": [
+        {
+          "icono": "🔥",
+          "titulo": {
+            "es": "Calefacción",
+            "en": "Heating",
+            "pt": "Aquecimento"
+          },
+          "texto": {
+            "es": "Ver el video de cómo usar la estufa",
+            "en": "Watch the video on how to use the heater",
+            "pt": "Ver o vídeo de como usar o aquecedor"
+          },
+          "accion": {
+            "tipo": "video",
+            "archivo": ""
+          }
+        },
+        {
+          "icono": "💧",
+          "titulo": {
+            "es": "Agua: es potable",
+            "en": "Water: drinkable",
+            "pt": "Água: é potável"
+          },
+          "texto": {
+            "es": "El agua de la canilla es apta para consumo.",
+            "en": "Tap water is safe to drink.",
+            "pt": "A água da torneira é própria para consumo."
+          },
+          "accion": null
+        },
+        {
+          "icono": "🗑️",
+          "titulo": {
+            "es": "Basura",
+            "en": "Trash",
+            "pt": "Lixo"
+          },
+          "texto": {
+            "es": "El contenedor se encuentra en la calle, ver foto",
+            "en": "The dumpster is on the street, see photo",
+            "pt": "A lixeira fica na rua, ver foto"
+          },
+          "accion": {
+            "tipo": "foto",
+            "archivo": ""
+          }
+        }
+      ]
+    }
+  }
+}
